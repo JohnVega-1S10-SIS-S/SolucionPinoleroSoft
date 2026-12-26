@@ -1,0 +1,60 @@
+1;2026-10-01;1101;25000.00;0.00;Aporte inicial de los socios;A;
+1;2026-10-01;1102;375000.00;0.00;Aporte inicial de los socios;A;
+1;2026-10-01;3101;0.00;400000.00;Aporte inicial de los socios;A;
+2;2026-10-02;1202;118800.00;0.00;Compra de 6 laptops y 1 servidor a CompuMarket Managua;N;
+2;2026-10-02;1102;0.00;70000.00;Compra de 6 laptops y 1 servidor a CompuMarket Managua;N;
+2;2026-10-02;2101;0.00;48800.00;Compra de 6 laptops y 1 servidor a CompuMarket Managua;N;
+3;2026-10-02;1201;48000.00;0.00;Compra de mobiliario de oficina;N;
+3;2026-10-02;1102;0.00;48000.00;Compra de mobiliario de oficina;N;
+4;2026-10-03;5101;21350.00;0.00;Pago del alquiler de la oficina de octubre;N;
+4;2026-10-03;1102;0.00;21350.00;Pago del alquiler de la oficina de octubre;N;
+5;2026-10-05;5102;2890.00;0.00;Pago del plan de Internet empresarial del mes;N;
+5;2026-10-05;1102;0.00;2890.00;Pago del plan de Internet empresarial del mes;N;
+6;2026-10-06;5103;4615.40;0.00;Pago de suscripciones mensuales de licencias de software;N;
+6;2026-10-06;1102;0.00;4615.40;Pago de suscripciones mensuales de licencias de software;N;
+7;2026-10-08;5106;1248.60;0.00;Compra de papeleria y utiles de oficina con fondos de caja;N;
+7;2026-10-08;1101;0.00;1248.60;Compra de papeleria y utiles de oficina con fondos de caja;N;
+8;2026-10-10;5104;6540.00;0.00;Pago de hosting dominios y servicios en la nube del mes;N;
+8;2026-10-10;1102;0.00;6540.00;Pago de hosting dominios y servicios en la nube del mes;N;
+9;2026-10-12;1102;40000.00;0.00;Proyecto de tienda en linea Distribuidora La Estrella;N;
+9;2026-10-12;1103;56500.00;0.00;Proyecto de tienda en linea Distribuidora La Estrella;N;Distribuidora La Estrella S.A.
+9;2026-10-12;4101;0.00;96500.00;Proyecto de tienda en linea Distribuidora La Estrella;N;Distribuidora La Estrella S.A.
+10;2026-10-15;1103;9350.00;0.00;Marketing digital mensual a Carniceria El Buen Corte;N;Carniceria El Buen Corte
+10;2026-10-15;4102;0.00;9350.00;Marketing digital mensual a Carniceria El Buen Corte;N;Carniceria El Buen Corte
+11;2026-10-18;1103;92600.00;0.00;Portal web y marketing digital de Seguros Cordillera;N;Seguros Cordillera S.A.
+11;2026-10-18;4101;0.00;78400.00;Portal web y marketing digital de Seguros Cordillera;N;Seguros Cordillera S.A.
+11;2026-10-18;4102;0.00;14200.00;Portal web y marketing digital de Seguros Cordillera;N;Seguros Cordillera S.A.
+12;2026-10-22;1102;12800.00;0.00;Marketing digital del mes de Distribuidora La Estrella cobrado de contado;N;
+12;2026-10-22;4102;0.00;12800.00;Marketing digital del mes de Distribuidora La Estrella cobrado de contado;N;Distribuidora La Estrella S.A.
+13;2026-10-26;1102;50000.00;0.00;Abono de Seguros Cordillera a su cuenta por cobrar;N;
+13;2026-10-26;1103;0.00;50000.00;Abono de Seguros Cordillera a su cuenta por cobrar;N;Seguros Cordillera S.A.
+14;2026-10-27;1102;5000.00;0.00;Abono de Carniceria El Buen Corte a su cuenta por cobrar;N;
+14;2026-10-27;1103;0.00;5000.00;Abono de Carniceria El Buen Corte a su cuenta por cobrar;N;Carniceria El Buen Corte
+15;2026-10-28;5107;84000.00;0.00;Pago de la planilla del 01 al 28 de octubre;N;
+15;2026-10-28;1102;0.00;84000.00;Pago de la planilla del 01 al 28 de octubre;N;
+16;2026-10-29;5105;3175.25;0.00;Pago del recibo de energia electrica y agua de la oficina;N;
+16;2026-10-29;1102;0.00;3175.25;Pago del recibo de energia electrica y agua de la oficina;N;
+17;2026-10-29;2101;15000.00;0.00;Abono a la deuda con CompuMarket Managua por equipo;N;
+17;2026-10-29;1102;0.00;15000.00;Abono a la deuda con CompuMarket Managua por equipo;N;
+18;2026-10-31;5108;3300.00;0.00;Depreciacion de octubre del equipo de computo;J;
+18;2026-10-31;1292;0.00;3300.00;Depreciacion de octubre del equipo de computo;J;
+19;2026-10-31;5108;400.00;0.00;Depreciacion de octubre del mobiliario y equipo;J;
+19;2026-10-31;1291;0.00;400.00;Depreciacion de octubre del mobiliario y equipo;J;
+20;2026-10-31;5107;9000.00;0.00;Salarios devengados y no pagados del 29 al 31 de octubre;J;
+20;2026-10-31;2102;0.00;9000.00;Salarios devengados y no pagados del 29 al 31 de octubre;J;
+24;2026-10-20;1101;1000.00;0.00;Prueba;A;
+24;2026-10-20;1101;0.00;1000.00;Prueba;A;
+25;2026-10-31;4101;174900.00;0.00;Cierre de ingresos contra Resumen de resultados;C;
+25;2026-10-31;4102;36350.00;0.00;Cierre de ingresos contra Resumen de resultados;C;
+25;2026-10-31;3301;0.00;211250.00;Cierre de ingresos contra Resumen de resultados;C;
+26;2026-10-31;3301;136519.25;0.00;Cierre de costos y gastos contra Resumen de resultados;C;
+26;2026-10-31;5101;0.00;21350.00;Cierre de costos y gastos contra Resumen de resultados;C;
+26;2026-10-31;5102;0.00;2890.00;Cierre de costos y gastos contra Resumen de resultados;C;
+26;2026-10-31;5103;0.00;4615.40;Cierre de costos y gastos contra Resumen de resultados;C;
+26;2026-10-31;5104;0.00;6540.00;Cierre de costos y gastos contra Resumen de resultados;C;
+26;2026-10-31;5105;0.00;3175.25;Cierre de costos y gastos contra Resumen de resultados;C;
+26;2026-10-31;5106;0.00;1248.60;Cierre de costos y gastos contra Resumen de resultados;C;
+26;2026-10-31;5107;0.00;93000.00;Cierre de costos y gastos contra Resumen de resultados;C;
+26;2026-10-31;5108;0.00;3700.00;Cierre de costos y gastos contra Resumen de resultados;C;
+27;2026-10-31;3301;74730.75;0.00;Cierre de Resumen de resultados a Utilidad del ejercicio;C;
+27;2026-10-31;3201;0.00;74730.75;Cierre de Resumen de resultados a Utilidad del ejercicio;C;

@@ -1,0 +1,22 @@
+1101;Caja General;Activo;Deudora
+1102;Bancos;Activo;Deudora
+1103;Clientes;Activo;Deudora
+1201;Mobiliario Y Equipo De Oficina;Activo;Deudora
+1202;Equipo De Computo;Activo;Deudora
+1291;Depreciacion Acumulada De Mobiliario Y Equipo;Contraactivo;Acreedora
+1292;Depreciacion Acumulada De Equipo De Computo;Contraactivo;Acreedora
+2101;Proveedores;Pasivo;Acreedora
+2102;Salarios Por Pagar;Pasivo;Acreedora
+3101;Capital Social;Patrimonio;Acreedora
+3201;Utilidad Del Ejercicio;Patrimonio;Acreedora
+3301;Resumen De Resultados;Patrimonio;Acreedora
+4101;Ingresos Por Desarrollo Web;Ingreso;Acreedora
+4102;Ingresos Por Marketing Digital;Ingreso;Acreedora
+5101;Gasto De Alquiler;Gasto;Deudora
+5102;Gasto De Internet;Gasto;Deudora
+5103;Gasto De Licencias De Software;Gasto;Deudora
+5104;Gasto De Hosting Y Servicios En La Nube;Gasto;Deudora
+5105;Gasto De Energia Electrica Y Agua;Gasto;Deudora
+5106;Gasto De Papeleria Y Utiles;Gasto;Deudora
+5107;Gasto De Salarios;Gasto;Deudora
+5108;Gasto De Depreciacion;Gasto;Deudora
